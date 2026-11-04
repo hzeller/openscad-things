@@ -3,6 +3,8 @@
 e=0.01;
 $fn=90;
 
+height=25;        // height providing the hopper volume. 25mm -> ~1Liter
+
 print_brim=false;
 
 // The actual wall on the machine is 2.7, so me make it a bit smaller
@@ -12,8 +14,6 @@ wall=2.4;  // small enough so that the lid holds without grabbing
 outer_w=193;
 outer_h=201;
 radius=15;
-
-height=25;        // height providing the hopper volume. 25mm -> ~1Liter
 
 lip=4;            // lip sitting in the cavity
 lip_offset=3;     // lip start from the outside wall
