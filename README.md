@@ -69,6 +69,8 @@ for f in ${SCAD_LIST} ; do NAME="$(basename -s.scad $f)"; git add img/${NAME}.pn
 [![screw-on-hose-connect](img/screw-on-hose-connect.png)](screw-on-hose-connect.scad)
 ## sdcard-grabber
 [![sdcard-grabber](img/sdcard-grabber.png)](sdcard-grabber.scad)
+## siemens-coffee-eq700-shoot
+[![siemens-coffee-eq700-shoot](img/siemens-coffee-eq700-shoot.png)](siemens-coffee-eq700-shoot.scad)
 ## snap-joint-test
 [![snap-joint-test](img/snap-joint-test.png)](snap-joint-test.scad)
 ## soap-holder
