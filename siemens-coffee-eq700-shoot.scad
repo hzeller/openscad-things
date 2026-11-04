@@ -1,4 +1,6 @@
 // Extension for the bean-shoot of the Siemens EQ700 coffee machine
+// (c) 2026 Henner Zeller <h.zeller@acm.org>
+// This work is licensed under CC BY 4.0.
 
 e=0.01;
 $fn=90;
