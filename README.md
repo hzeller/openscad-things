@@ -33,10 +33,10 @@ for f in ${SCAD_LIST} ; do NAME="$(basename -s.scad $f)"; git add img/${NAME}.pn
 [![dimension-bracket](img/dimension-bracket.png)](dimension-bracket.scad)
 ## dosing-funnel-porta
 [![dosing-funnel-porta](img/dosing-funnel-porta.png)](dosing-funnel-porta.scad)
+## drawer-handle
+[![drawer-handle](img/drawer-handle.png)](drawer-handle.scad)
 ## feed-through
 [![feed-through](img/feed-through.png)](feed-through.scad)
-## framework
-[![framework](img/framework.png)](framework.scad)
 ## funnel-holder
 [![funnel-holder](img/funnel-holder.png)](funnel-holder.scad)
 ## hinge
@@ -49,6 +49,8 @@ for f in ${SCAD_LIST} ; do NAME="$(basename -s.scad $f)"; git add img/${NAME}.pn
 [![jar](img/jar.png)](jar.scad)
 ## light-bracket
 [![light-bracket](img/light-bracket.png)](light-bracket.scad)
+## luerlock-nozzle
+[![luerlock-nozzle](img/luerlock-nozzle.png)](luerlock-nozzle.scad)
 ## measure-wedge
 [![measure-wedge](img/measure-wedge.png)](measure-wedge.scad)
 ## microscope-camera-sleeve
