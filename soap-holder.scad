@@ -1,3 +1,7 @@
+// Magnetic soap holder
+// (c) 2026 Henner Zeller <h.zeller@acm.org>
+// This work is licensed under CC BY 4.0.
+
 $fn=120;
 e=0.01;
 
